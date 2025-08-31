@@ -1,0 +1,109 @@
+/* Footer styling */
+.footer {
+  background-color: #0f1113; 
+  color: #fff;
+  font-family: sans-serif;
+  padding-top: 40px;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15%;
+  margin-bottom: 2%;
+}
+
+.bottomlogo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: left;
+}
+
+.bottomHead {
+  display: flex;
+  align-items: center;
+
+}
+
+.bottomHead a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 50px;
+}
+
+.hr {
+  border: none;
+  border-top: 1px solid #525252;
+  width: 95%;
+  margin: 0px auto;
+}
+
+.bottomBar {
+  background-color: #0f1113;
+  padding: 20px;
+  text-align: center;
+}
+
+.bottomContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bottomLinks {
+  display: flex;
+  font-size: 12px;
+  gap: 20px;
+}
+
+.bottomContent a {
+  color: #7c7c7c;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+}
+
+.bottomContent p {
+  margin-left: 30px;
+  color: #7c7c7c;
+  width: 200px;
+  font-size: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .footer .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.swappoImage {
+  width: 200px; /* Adjust width as needed */
+  height: auto; /* Maintain aspect ratio */
+  display: block; /* Ensures it does not behave like inline elements */
+  margin: 0 auto 10px; /* Centers the image and adds spacing below */
+}
+
+.socialicon{
+  display: flex;
+  gap:10px;
+  margin-left: 30px;
+}
+
+.socialicon img {
+  width: 40px; /* Adjust size as needed */
+  height: auto;
+  cursor: pointer; /* Makes icons clickable */
+  transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.socialicon img:hover {
+  transform: scale(1.2); /* Slightly enlarges icons on hover */
+}
+
+

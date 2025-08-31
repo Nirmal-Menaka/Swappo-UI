@@ -1,0 +1,97 @@
+@keyframes fadeInY {
+  0% {
+    opacity: 0;
+    transform: translateY(50px); /* Starts from below */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0); /* Ends at normal position */
+  }
+}
+
+.home-container {
+  display: flex;
+  margin-top: 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  text-align: center;
+  animation: fadeInY 1s ease-out; /* Applying the fade-in animation */
+}
+  
+  .setlocContainer {
+    display: flex;
+    width: 85%;
+    padding: 1%;
+    gap: 40%;
+    background-color: rgb(243, 252, 255);
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+  }
+  
+  .setlocinfo {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .setlocinfo h1 {
+    font-size: 40px;
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #585858;
+  }
+  
+  .setlocinfo h2 {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #28b0c2;
+  }
+  
+  .setlocinfo p {
+    font-size: 15px;
+    color: #646464;
+  }
+  
+  .setlocButton {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background-color: #28b0c2;
+    color: white;
+    border-radius: 10px;
+  }
+  
+  .setlocButton:hover {
+    background-color: #ff8839;
+  }
+  
+  /* Scoped styles */
+  .home-container .setlocContainer .setlocinfo h1 {
+    font-size: 2.5rem;
+    width: 100%;
+    margin: 0;
+  }
+  
+  .home-container .setlocContainer .setlocButton {
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background-color: #28b0c2;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  
+  .home-container .setlocContainer .setlocButton:hover {
+    background-color: #3dc4d6;
+  }
+  
+
+
+  
